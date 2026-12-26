@@ -1,0 +1,38 @@
+*.iml
+.gradle/
+.kotlin/
+/local.properties
+local.properties
+
+# Android Studio / IntelliJ
+/.idea/
+
+# Build outputs
+/build/
+/app/build/
+/app/release/
+/app/debug/
+/captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+
+# Signing keys & secrets
+*.jks
+*.keystore
+keystore.properties
+
+# Logs & dumps
+*.log
+hs_err_pid*.log
+*.hprof
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Note: app/src/main/assets/ (dict.core, dict.extras, dict.search, words.txt)
+# is intentionally tracked so anyone can clone and build Lexis directly.
