@@ -10,7 +10,7 @@ Everything is bundled inside the app—no internet connection, no account, no ad
   - **Green** — Valid Scrabble word (with standard tile score badge)
   - **Neutral** — Valid dictionary word, not playable in Scrabble
   - **Red** — Not a recognized word
-- **Expandable summary cards:** Shows a compact preview at the top (headword, IPA, pronunciation via Android `TextToSpeech`, bookmark button, Scrabble status pill, case variants, top 2 senses, and inline base-word gloss for referral-only entries) so long entries like *set* don't bury the word list. Tap **Full entry** to expand all parts of speech, numbered senses with usage tags (`obsolete`, `archaic`, `slang`, `rare`, etc.), resolved base definitions, etymology, inflected forms, synonyms, antonyms, homophones, and rhymes.
+- **Expandable summary cards:** Shows a compact preview at the top (headword, IPA, pronunciation via Android `TextToSpeech`, bookmark button, Scrabble status pill, case variants, top 2 senses, and inline base-word gloss for referral-only entries) so long entries like *set* don't bury the word list. Tap **Full entry** to expand all parts of speech, numbered senses with usage tags (`obsolete`, `archaic`, `slang`, `rare`, etc.), resolved base definitions, etymology, inflected forms, synonyms, antonyms, and homophones.
 - **Unlimited on-demand browsing:** Prefix browsing uses `O(log N)` binary search ranges directly over the sorted dictionary and Scrabble word list—no result cap and no upfront list copy, with exact total counts.
 - **Flexible search modes:**
   - **Prefix** (default) — live browsing as you type
@@ -28,7 +28,7 @@ All dictionary files live in `app/src/main/assets/` and are intentionally commit
 | File | Size | Contents |
 | --- | --- | --- |
 | `dict.core` | 47.17 MB | 1,395,296 headwords · 1,497,821 entries · 1,793,689 senses · IPA for 101,432 headwords (7.3%) |
-| `dict.extras` | 30.51 MB | Etymology, forms, synonyms, antonyms, rhymes, homophones, related forms (92.7% of headwords) |
+| `dict.extras` | 29.94 MB | Etymology, forms, synonyms, antonyms, homophones, related forms (92.7% of headwords) |
 | `dict.search` | 4.80 MB | Front-coded Deflate search & IPA skeleton index |
 | `words.txt` | 2.69 MB | 279,496-word uppercase Scrabble reference list |
 

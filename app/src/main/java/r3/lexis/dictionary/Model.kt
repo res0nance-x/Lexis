@@ -129,7 +129,6 @@ data class EntryExtras(
     val forms: List<String> = emptyList(),
     val synonyms: List<String> = emptyList(),
     val antonyms: List<String> = emptyList(),
-    val rhymes: List<String> = emptyList(),
     val homophones: List<String> = emptyList(),
     val relatedForms: List<String> = emptyList()
 )

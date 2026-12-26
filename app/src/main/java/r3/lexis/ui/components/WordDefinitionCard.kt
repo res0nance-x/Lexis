@@ -389,12 +389,11 @@ private fun ExpandedBody(
         val forms = extraEntries.flatMap { it.forms }.distinct()
         val synonyms = extraEntries.flatMap { it.synonyms }.distinct()
         val antonyms = extraEntries.flatMap { it.antonyms }.distinct()
-        val rhymes = extraEntries.flatMap { it.rhymes }.distinct()
         val homophones = extraEntries.flatMap { it.homophones }.distinct()
 
         val hasAnyExtras = etymologies.isNotEmpty() || forms.isNotEmpty() ||
             synonyms.isNotEmpty() || antonyms.isNotEmpty() ||
-            rhymes.isNotEmpty() || homophones.isNotEmpty()
+            homophones.isNotEmpty()
 
         if (hasAnyExtras) {
             HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
@@ -433,20 +432,6 @@ private fun ExpandedBody(
                 }
                 if (forms.isNotEmpty()) {
                     WordChipSection(title = "Forms", words = forms, onWordClick = onWordClick)
-                }
-                if (rhymes.isNotEmpty()) {
-                    Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
-                        Text(
-                            text = "Rhymes",
-                            style = MaterialTheme.typography.labelLarge,
-                            color = MaterialTheme.colorScheme.secondary
-                        )
-                        Text(
-                            text = rhymes.joinToString("  ·  "),
-                            style = MaterialTheme.typography.bodyMedium,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant
-                        )
-                    }
                 }
             }
         }
@@ -637,6 +622,5 @@ private fun EntryExtras.hasDisplayableContent(): Boolean {
         forms.isNotEmpty() ||
         synonyms.isNotEmpty() ||
         antonyms.isNotEmpty() ||
-        rhymes.isNotEmpty() ||
         homophones.isNotEmpty()
 }

@@ -41,10 +41,9 @@ object DictCodec {
             val forms = readStringList(bytes, pos)
             val syns = readStringList(bytes, pos)
             val ants = readStringList(bytes, pos)
-            val rhymes = readStringList(bytes, pos)
             val homophones = readStringList(bytes, pos)
             val relForms = readStringList(bytes, pos)
-            entries.add(EntryExtras(p, etymNum, etym, forms, syns, ants, rhymes, homophones, relForms))
+            entries.add(EntryExtras(p, etymNum, etym, forms, syns, ants, homophones, relForms))
         }
         return WordExtras(word, entries)
     }
